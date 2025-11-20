@@ -1,0 +1,103 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef2ff, #e0f2fe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #1f2933;
+}
+
+.page-wrapper {
+  width: 100%;
+  max-width: 600px;
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  font-size: 2rem;
+  color: #111827;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: #6b7280;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 24px 20px 28px;
+  box-shadow: 0 15px 30px rgba(15, 23, 42, 0.12);
+}
+
+.card-title {
+  font-size: 1.4rem;
+  margin-bottom: 16px;
+  color: #111827;
+  border-left: 4px solid #3b82f6;
+  padding-left: 10px;
+}
+
+.fruit-list {
+  list-style: none;
+  margin-bottom: 16px;
+}
+
+.fruit-list li {
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 10px;
+  background-color: #f9fafb;
+  color: #1d4ed8;          /* blue text will also be set via jQuery */
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fruit-list li::before {
+  content: "●";
+  font-size: 0.6rem;
+  color: #3b82f6;
+}
+
+.fruit-list li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.08);
+}
+.first-item {
+  background-color: #dcfce7 !important; /* light green */
+}
+
+.last-item {
+  background-color: #fee2e2 !important; /* light red */
+}
+
+.total-text {
+  margin-top: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+
+.footer {
+  text-align: center;
+  margin-top: 18px;
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
